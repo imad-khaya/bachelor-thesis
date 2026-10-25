@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    "sample reproduced independently",
+    "50 conversations per group",
+    "original fields and row membership preserved",
+    "empty scoring verified",
+    "all 800 volatility values independently recomputed with NumPy",
+    "all group means and medians independently recomputed",
+    "protected file hashes verified",
+    "formula edge cases passed separately"
+  ],
+  "bridged_gaps": 5,
+  "protected_files": 31
+}

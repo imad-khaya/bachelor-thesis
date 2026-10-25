@@ -1,0 +1,17 @@
+2026-10-19 10:07:16.944: [INFO] CurrentProfilePath: C:\Users\ikhaya\Desktop\thesis\presentation\supervisor_dashboard\.browser-check-cdp\Default
+2026-10-19 10:07:16.944: [INFO] Profiles total count: 1
+2026-10-19 10:07:16.944: [INFO] Profile: name=Profil 1 path=C:\Users\ikhaya\Desktop\thesis\presentation\supervisor_dashboard\.browser-check-cdp\Default lastActive=null
+2026-10-19 10:07:16.944: [INFO] LastUsedProfileDir: C:\Users\ikhaya\Desktop\thesis\presentation\supervisor_dashboard\.browser-check-cdp\Default
+2026-10-19 10:07:16.944: [INFO] VisibilityChanged: 0
+2026-10-19 10:07:16.982: [INFO] OnDoneLoading sync enabled: 0
+2026-10-19 10:07:16.982: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-19 10:07:16.982: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-19 10:07:16.982: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-19 10:07:17.047: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-10-19 10:07:22.832: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-10-19 10:07:22.840: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-10-19 10:07:22.851: [INFO] Primary account changed.
+2026-10-19 10:07:22.851: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-10-19 10:07:22.865: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-10-19 10:07:30.295: [INFO] BookmarkNodeAdded, ABU: 0
+2026-10-19 10:07:30.467: [INFO] Sync initialization duration: 7228ms

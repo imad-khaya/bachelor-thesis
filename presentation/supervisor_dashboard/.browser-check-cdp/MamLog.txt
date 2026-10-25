@@ -1,0 +1,27 @@
+[2026-10-19T10:07:22.841Z] [INFO] ========================================================================================================================
+[2026-10-19T10:07:22.844Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 155.0.4283.62
+SDK: 2.4.2.0
+OS: windows 10.0.22631.6199
+DeviceType: Desktop
+Manufacturer: Acer
+Model: TravelMate P648-G3-M
+Telemetry: yes
+Managed device support: enabled
+[2026-10-19T10:07:22.844Z] [INFO] Telemetry session 49183b47-894f-4771-bddc-94bc7f1b23e9.
+[2026-10-19T10:07:22.844Z] [INFO] ECS client initialized.
+[2026-10-19T10:07:22.844Z] [INFO] Initializing cache (v1).
+[2026-10-19T10:07:22.845Z] [INFO] Flight configuration defaults:
+{"924da161-897f-4061-ad83-eca72d58a16e_0":{"source":0,"value":false},"DesktopMAM_Canary":{"source":0,"value":0},"f9fec151-8ff5-437c-a028-0e92e9878d8d_0":{"source":0,"value":false},"f9fec151-8ff5-437c-a028-0e92e9878d8d_1":{"source":0,"value":false}}
+[2026-10-19T10:07:22.845Z] [INFO] Registered Flight Client FlightClientId:6a1b553f-06f8-43f5-8e14-2f7a7e4c3a01 with new flight key 8a20b230-6e89-436d-a47b-5ceb3c37ad0f.
+[2026-10-19T10:07:22.909Z] [INFO] Started ECS service request processing.
+[2026-10-19T10:07:22.909Z] [INFO] Fetching flight data for flight key 8a20b230-6e89-436d-a47b-5ceb3c37ad0f...
+[2026-10-19T10:07:22.986Z] [INFO] Flight data fetch for flight key 8a20b230-6e89-436d-a47b-5ceb3c37ad0f succeeded. (EcsCorrelationId:MIRA: 3b323a90-bfc8-ec39-1da2-1d87cd1fc960 FR2P281CA0029 2026-10-19T10:07:22.958Z)
+[2026-10-19T10:07:22.986Z] [INFO] Scheduling next ECS request for flight key 8a20b230-6e89-436d-a47b-5ceb3c37ad0f at 2026-10-19T11:07:22.986Z.
+[2026-10-19T10:07:22.986Z] [INFO] Application flight configuration updated:
+{"924da161-897f-4061-ad83-eca72d58a16e_0":{"source":0,"value":false},"DesktopMAM_Canary":{"source":1,"value":1},"f9fec151-8ff5-437c-a028-0e92e9878d8d_0":{"source":0,"value":false},"f9fec151-8ff5-437c-a028-0e92e9878d8d_1":{"source":0,"value":false}}
+[2026-10-19T10:07:46.977Z] [INFO] Shutting down.
+[2026-10-19T10:07:46.977Z] [INFO] Stopping ECS service request processing and discarding any remaining scheduled requests...
+[2026-10-19T10:07:46.977Z] [INFO] Stopped ECS service request processing.
+[2026-10-19T10:07:46.978Z] [INFO] Stopping the task scheduler and canceling any outstanding work items...
+[2026-10-19T10:07:46.978Z] [INFO] Task scheduler has stopped, and all work has been canceled.

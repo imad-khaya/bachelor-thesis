@@ -1,0 +1,94 @@
+{
+  "scope": "Metadata structure only; no statistical tests, effect sizes, AUCs, exclusions or score changes",
+  "conversations": 3342,
+  "labels": {
+    "derailed": 1677,
+    "stable": 1665
+  },
+  "all_retained_pair_links_reciprocal": true,
+  "all_retained_partners_exist_in_raw": true,
+  "complete_pairs": 1394,
+  "paired_conversations": 2788,
+  "complete_pair_label_composition": {
+    "derailed+stable": 1394
+  },
+  "complete_pairs_by_year": {
+    "2019": 1111,
+    "2018": 283
+  },
+  "complete_pairs_same_year": 1394,
+  "complete_pairs_same_page": 1394,
+  "cross_page_complete_pairs": [],
+  "unmatched_conversations": 554,
+  "unmatched_labels": {
+    "derailed": 283,
+    "stable": 271
+  },
+  "unmatched_year_label": {
+    "2018_derailed": 92,
+    "2018_stable": 108,
+    "2019_derailed": 191,
+    "2019_stable": 163
+  },
+  "unmatched_partner_ordering_status": {
+    "QUESTIONABLE": 554
+  },
+  "unmatched_partner_ordering_reasons_overlapping": {
+    "ambiguous_tie": 196,
+    "missing_reply_target": 361,
+    "self_reply": 32
+  },
+  "unmatched_same_page_as_raw_partner": 554,
+  "pages": 1701,
+  "page_conversation_count_distribution": {
+    "1": 448,
+    "2": 1112,
+    "3": 38,
+    "4": 63,
+    "5": 10,
+    "6": 11,
+    "7": 4,
+    "8": 5,
+    "9": 2,
+    "10": 1,
+    "11": 2,
+    "12": 2,
+    "13": 1,
+    "15": 1,
+    "18": 1
+  },
+  "page_label_composition": {
+    "derailed_only": 227,
+    "both_labels": 1253,
+    "stable_only": 221
+  },
+  "conversations_on_multiconversation_pages": 2894,
+  "max_conversations_on_page": 18,
+  "pages_with_complete_pairs": 1246,
+  "complete_pairs_per_page_distribution": {
+    "1": 1149,
+    "2": 67,
+    "3": 19,
+    "4": 5,
+    "5": 4,
+    "6": 1,
+    "8": 1
+  },
+  "unmatched_pages": 521,
+  "unmatched_pages_also_containing_complete_pairs": 66,
+  "unmatched_conversations_on_pages_with_complete_pairs": 91,
+  "unmatched_on_singleton_pages": 448,
+  "python": "3.13.7",
+  "input_sha256": {
+    "metadata": "9764383802e8e98dfa50f8e36132d620490d96a8839fe9d1d702fc3047c9fabc",
+    "membership": "307f1cd62d065929678d0088af5320396412a6a3bfdb2cbb4181b7280ec49802",
+    "ordering_review": "bc626d5453acb0e063e8ce48c5cf7225a553703001468f113c44f5a8d036886d"
+  },
+  "input_files": {
+    "metadata": "data/raw/conversations-gone-awry-corpus/conversations.json",
+    "membership": "data/processed/cga_volatility.csv",
+    "ordering_review": ".docs/step_2a_ordering_quality.csv"
+  },
+  "script_sha256": "893beadd2e085e0eacf8cf8e4e201f4910b954d2058fe2a0fb46a0a1d8d54e52",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,2 @@
+data/raw/conversations-gone-awry-corpus/utterances.jsonl filter=lfs diff=lfs merge=lfs -text
+data/raw/conversations-gone-awry-corpus/info.parsed.jsonl filter=lfs diff=lfs merge=lfs -text
