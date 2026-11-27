@@ -1,0 +1,2 @@
+variable,mean_stable,mean_derailed,mean_difference,clustered_se,t_statistic,degrees_of_freedom,p_value,significant_at_0_05
+scored_turns,5.915915915915916,6.456171735241503,0.5402558193255934,0.04882349123596245,11.0654892890505,1700,1.5661794275160658e-27,True

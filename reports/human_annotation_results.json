@@ -1,0 +1,10 @@
+{
+  "n_annotated": 98,
+  "sentiment_spearman": 0.6165546635635769,
+  "sentiment_pearson": 0.5613518199905223,
+  "anger_baber_spearman": 0.4747654123564159,
+  "anger_baber_pearson": 0.5013083808952814,
+  "anger_hartmann_spearman": 0.2208209518286801,
+  "anger_hartmann_pearson": 0.22707610472336756,
+  "toxicity_vs_anger_spearman": 0.28457236240699957
+}

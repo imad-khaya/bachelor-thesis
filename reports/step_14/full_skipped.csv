@@ -1,0 +1,10 @@
+signal,metric,category,skipped,nan_count
+sentiment,ar1,inertia,NaN values,6
+anger,ar1,inertia,NaN values,6
+toxicity,ar1,inertia,NaN values,6
+emo_anger,ar1,inertia,NaN values,6
+emo_disgust,ar1,inertia,NaN values,6
+emo_fear,ar1,inertia,NaN values,6
+emo_joy,ar1,inertia,NaN values,6
+emo_sadness,ar1,inertia,NaN values,6
+emo_surprise,ar1,inertia,NaN values,6
