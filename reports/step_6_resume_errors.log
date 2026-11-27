@@ -1,11 +1,0 @@
-Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|##########| 201/201 [00:00<00:00, 15301.29it/s]
-[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: cardiffnlp/twitter-roberta-base-sentiment-latest
-Key                         | Status     |  | 
-----------------------------+------------+--+-
-roberta.pooler.dense.bias   | UNEXPECTED |  | 
-roberta.pooler.dense.weight | UNEXPECTED |  | 
-
-Notes:
-- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
-Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   9%|9         | 19/201 [00:00<00:00, 185.27it/s]Loading weights:  19%|#8        | 38/201 [00:00<00:01, 162.51it/s]Loading weights:  27%|##7       | 55/201 [00:00<00:01, 139.00it/s]Loading weights: 100%|##########| 201/201 [00:00<00:00, 492.19it/s]
-[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (664 > 512). Running this sequence through the model will result in indexing errors
