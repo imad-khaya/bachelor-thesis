@@ -58,8 +58,6 @@ ax.axhline(y=0.5, color="grey", linestyle="--", linewidth=1, label="Chance (0.5)
 
 ax.set_xlabel("Signal", fontsize=13)
 ax.set_ylabel("Best AUC (ROC)", fontsize=13)
-ax.set_title("Figure 2: Best AUC per signal \u2014 full conversation vs pre-attack",
-             fontsize=13, pad=12)
 ax.set_xticks(x)
 ax.set_xticklabels(DISPLAY_LABELS, fontsize=11)
 ax.tick_params(axis="y", labelsize=12)

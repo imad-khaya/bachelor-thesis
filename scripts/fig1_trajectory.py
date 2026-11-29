@@ -52,8 +52,6 @@ if attack_turn is not None:
 
 ax.set_xlabel("Turn number", fontsize=13)
 ax.set_ylabel("Anger intensity", fontsize=13)
-ax.set_title("Figure 1: Example anger trajectories for a stable and derailed conversation",
-             fontsize=13, pad=12)
 ax.legend(fontsize=12, frameon=True, edgecolor="grey")
 ax.tick_params(labelsize=12)
 ax.set_xticks(range(1, max(max(stable_turns), max(derailed_turns)) + 1))

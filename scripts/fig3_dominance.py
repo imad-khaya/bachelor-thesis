@@ -75,9 +75,6 @@ ax.set_xlim(0, 105)
 ax.tick_params(axis="both", labelsize=12)
 ax.legend(fontsize=11, loc="lower right")
 
-ax.set_title("Figure 3: Attack-turn dominance by signal",
-             fontsize=14, fontweight="bold", pad=12)
-
 ax.spines["top"].set_visible(False)
 ax.spines["right"].set_visible(False)
 

@@ -21,6 +21,13 @@ from statsmodels.regression.linear_model import OLS
 from statsmodels.stats.multitest import multipletests
 
 ROOT = Path(__file__).resolve().parents[1]
+
+METRIC_CATEGORY = {
+    'population_sd': 'variability', 'range': 'variability',
+    'mssd': 'instability', 'mean_absolute_change': 'instability',
+    'maximum_shift': 'instability', 'ar1': 'inertia', 'slope': 'direction',
+}
+
 EXTENDED_VOL = ROOT / 'data' / 'processed' / 'cga_extended_volatility.csv'
 EXTENDED_SCORES = ROOT / 'data' / 'processed' / 'cga_extended_scores.csv'
 RAW = ROOT / 'data' / 'raw' / 'conversations-gone-awry-corpus' / 'conversations.json'
@@ -186,7 +193,8 @@ def main():
                       for r in vol_rows]
             y = np.array(values)
             rq2, rq3 = run_comparison(y, d, cluster_groups, G, N)
-            meta = dict(signal=signal, metric=metric)
+            meta = dict(signal=signal, metric=metric,
+                        category=METRIC_CATEGORY[metric])
             if rq2 is None:
                 skipped.append(dict(**meta, skipped='NaN values',
                                     nan_count=int(np.sum(np.isnan(y)))))
@@ -211,7 +219,8 @@ def main():
                       for r in vol_rows]
             y = np.array(values)
             result = run_length_adjusted(y, d, lengths, cluster_groups, G, N)
-            meta = dict(signal=signal, metric=metric)
+            meta = dict(signal=signal, metric=metric,
+                        category=METRIC_CATEGORY[metric])
             if result is None:
                 len_results.append(dict(**meta, skipped='NaN values'))
                 continue
@@ -280,7 +289,8 @@ def main():
             values = [pre_attack_vol[c][col] for c in pa_cids]
             y = np.array(values)
             rq2, rq3 = run_comparison(y, pa_d, pa_groups, pa_G, pa_N)
-            meta = dict(signal=signal, metric=metric)
+            meta = dict(signal=signal, metric=metric,
+                        category=METRIC_CATEGORY[metric])
             if rq2 is None:
                 pa_results.append(dict(**meta, skipped='NaN values'))
                 continue
@@ -301,7 +311,8 @@ def main():
             values = [pre_attack_vol[c][col] for c in pa_cids]
             y = np.array(values)
             result = run_length_adjusted(y, pa_d, pa_lens, pa_groups, pa_G, pa_N)
-            meta = dict(signal=signal, metric=metric)
+            meta = dict(signal=signal, metric=metric,
+                        category=METRIC_CATEGORY[metric])
             if result is None:
                 pa_len_results.append(dict(**meta, skipped='NaN values'))
                 continue
